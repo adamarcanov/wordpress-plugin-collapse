@@ -1,0 +1,15 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 2,
+	"name": "arcanov/collapse",
+	"version": "0.1.0",
+	"title": "Collapse Element",
+	"category": "widgets",
+	"description": "",
+	"supports": {
+		"html": false
+	},
+	"textdomain": "collapse-element",
+	
+	"editorScript": "file:./index.js"
+}

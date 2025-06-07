@@ -1,0 +1,57 @@
+@mixin transition($x){
+    transition: $x;
+    -webkit-transition: $x;
+    -moz-transition: $x;
+    -ms-transition: $x;
+    -o-transition: $x;
+}
+
+.wp-site-blocks {
+    .acv-collapse--wrapper {
+        .acv-collapse {
+
+            .acv-collapse-trigger {
+                position: relative;
+
+                p {
+                    margin-top: 0;
+                    margin-bottom: 0;
+                }
+
+                &:hover {
+                    cursor: pointer;
+                }
+
+                &.acv-element--sticky {
+                    position: sticky;
+                    top: 0; // best way is detect top by .js (detect navigation elements etc)
+                    z-index: 50;
+                }
+            }
+
+            .acv-collapse-panel {
+                position: relative;
+                overflow: hidden;
+                visibility: hidden;
+                @include transition(all .2s ease-in-out);
+                
+                .acv-collapse-panel-wrapper {
+                    padding-top: 1px;
+                    padding-bottom: 1px;
+                }
+            }
+
+            &:not(.acv-collapse__active) {
+                .acv-collapse-panel {
+                    height: 0;
+                }
+            }
+
+            &.acv-collapse__active {
+                .acv-collapse-panel {
+                    visibility: visible;
+                }
+            }
+        }
+    }
+}

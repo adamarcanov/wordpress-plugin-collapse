@@ -1,0 +1,24 @@
+{
+	"name": "arcanov-collapse",
+	"version": "1.0.0",
+	"description": "Collapse bars for wordpress block editor",
+	"author": "Adam Arcanov",
+	"license": "GPL-2.0-or-later",
+	"main": "build/index.js",
+	"scripts": {
+		"build": "wp-scripts build --mode=production",
+		"start": "wp-scripts start --mode=production"
+	},
+	"devDependencies": {
+		"@offactory/format-hash": "^1.0.1",
+		"@wordpress/block-editor": "12.1.0",
+		"@wordpress/blocks": "12.10.0",
+		"@wordpress/components": "24.0.0",
+		"@wordpress/data": "^9.3.0",
+		"@wordpress/element": "^5.11.0",
+		"@wordpress/scripts": "^26.15.0"
+	},
+	"dependencies": {
+		"classnames": "^2.3.2"
+	}
+}

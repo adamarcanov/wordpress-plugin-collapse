@@ -1,0 +1,15 @@
+{
+  "name": "arcanov/wordpress-plugin-collapse",
+  "type": "wordpress-plugin",
+  "description": "Collapse bars for wordpress block editor",
+  "homepage": "https://arcanov.com",
+  "authors": [
+    {
+      "name": "Adam Arcanov",
+      "homepage": "https://github.com/adamarcanov"
+    }
+  ],
+  "require": {
+    "php": ">=7.4"
+  }
+}

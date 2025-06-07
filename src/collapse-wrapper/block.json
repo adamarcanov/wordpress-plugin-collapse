@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 2,
+	"name": "arcanov/collapse-wrapper",
+	"version": "1.0.0",
+	"title": "Collapse Wrapper",
+	"category": "widgets",
+	"description": "",
+	"supports": {
+		"html": false
+	},
+	"textdomain": "collapse-wrapper",
+	
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+
+	"editorScript": "file:./index.js",
+	"viewScript": [ "file:./front-script.js" ]
+}

@@ -8,7 +8,7 @@ import { name } from './block.json'
 
 registerBlockType( name, {
     // icon: iconCollapseActions,
-    // parent: [ 'piwikpro/collapse-wrapper' ],
+    // parent: [ 'arcanov/collapse-wrapper' ],
     
     edit() {
         return (

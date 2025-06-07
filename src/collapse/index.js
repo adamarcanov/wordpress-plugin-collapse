@@ -16,7 +16,7 @@ import { name } from './block.json'
 registerBlockType( name, {
     icon: iconCollapse,
 
-    parent: [ 'piwikpro/collapse-wrapper' ],
+    parent: [ 'arcanov/collapse-wrapper' ],
 
     attributes: {
         tab: {

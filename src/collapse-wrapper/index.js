@@ -46,7 +46,7 @@ registerBlockType( name, {
         const block = getBlocksByClientId(clientId)[0];
         if (block && block.innerBlocks) {
             block.innerBlocks
-                .filter( block => block.name === 'piwikpro/collapse' )
+                .filter( block => block.name === 'arcanov/collapse' )
                 .map( ( child, index ) => updateBlockAttributes(child.clientId, { index, collapseInitStatus, isStickyHeader }))
         }
 
@@ -106,8 +106,8 @@ registerBlockType( name, {
                         <InnerBlocks
                             renderAppender={ InnerBlocks.ButtonBlockAppender }
                             allowedBlocks={[
-                                'piwikpro/collapse',
-                                'piwikpro/collapse-actions'
+                                'arcanov/collapse',
+                                'arcanov/collapse-actions'
                             ]}
                         />
                     </div>

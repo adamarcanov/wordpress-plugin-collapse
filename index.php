@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: Collapse Blocks
+ * Plugin Name: Arcanov Collapse Blocks
  * Description: Collapse bars for wordpress block editor
  * Version: 1.0.0
  * Author: Adam Arcanov

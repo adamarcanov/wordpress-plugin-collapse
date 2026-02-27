@@ -101,16 +101,14 @@ registerBlockType( name, {
                     </PanelBody>
                 </InspectorControls>
 
-                <div { ...useBlockProps() }>
-                    <div className={ combinedClassName }>
-                        <InnerBlocks
-                            renderAppender={ InnerBlocks.ButtonBlockAppender }
-                            allowedBlocks={[
-                                'arcanov/collapse',
-                                'arcanov/collapse-actions'
-                            ]}
-                        />
-                    </div>
+                <div { ...useBlockProps({ className: combinedClassName }) }>
+                    <InnerBlocks
+                        renderAppender={ InnerBlocks.ButtonBlockAppender }
+                        allowedBlocks={[
+                            'arcanov/collapse',
+                            'arcanov/collapse-actions'
+                        ]}
+                    />
                 </div>
             </>
         )

@@ -4,6 +4,8 @@
  * Description: Collapse bars for wordpress block editor
  * Version: 1.0.0
  * Author: Adam Arcanov
+ * License: GPL v2 or later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  */
 
 /**
